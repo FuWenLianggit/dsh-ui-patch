@@ -1,0 +1,27 @@
+{
+  "name": "dsh-ui-patch",
+  "version": "0.1.0",
+  "description": "DSH web UI overlay patch for the maid-atelier whale skin: wider conversation column, reply/reasoning width alignment, unified workbench chrome, terminal readability, solid conversation header, and light-theme text contrast. Does not modify the skin package.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    }
+  }
+}

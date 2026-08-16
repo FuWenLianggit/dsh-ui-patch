@@ -1,0 +1,6 @@
+# dsh-ui-patch bundle patch: mounts the overlay row. The client half (discovered
+# via dsh.client) injects a style sheet that patches the maid-atelier skin's
+# layout and contrast without touching the skin package itself.
+- insert:
+    - id: ui-patch
+      name: 'dsh-ui-patch'
